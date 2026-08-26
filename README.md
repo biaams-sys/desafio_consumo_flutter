@@ -53,13 +53,17 @@ desafio/hidratacao/
    git clone [https://github.com/seu-usuario/desafio.git](https://github.com/seu-usuario/desafio.git)
 Acesse a pasta do projeto:
 
-Bash
+```bash
 cd desafio/hidratacao
-Instale as dependências:
 
-Bash
+```
+```bash
+Instale as dependências:
+```
+```bash
 flutter pub get
 Execute a aplicação:
+flutter run -chrome
 
 Bash
 flutter run
