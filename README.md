@@ -32,12 +32,15 @@ O **HydroTracker** é um aplicativo mobile focado na saúde e hidratação diár
 
 desafio/hidratacao/
 ├── assets/
+|
 │   └── beber-agua.png
+|
 ├── lib/
 │   ├── home_screen.dart
 │   ├── main.dart
 │   ├── registro_agua.dart
 │   └── splash_screen.dart
+|
 └── pubspec.yaml
 
 
