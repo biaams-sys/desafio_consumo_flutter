@@ -1,10 +1,11 @@
-# 💧 HydroTracker — Controlar Consumo de Água
+#  HydroTracker — Controlar Consumo de Água
 
 O **HydroTracker** é um aplicativo mobile focado na saúde e hidratação diária. Ele permite que o usuário registre o consumo diário de água, calculando a meta recomendada com base no peso corporal (35 mL por kg) e exibindo a porcentagem concluída em tempo real.
+*NOME FICTÍCIO*
 
 ---
 
-## 📷 Screenshots
+##  Screenshots
 
 | Tela Splash | Painel & Grade | Registrar Consumo |
 | :---: | :---: | :---: |
@@ -12,7 +13,7 @@ O **HydroTracker** é um aplicativo mobile focado na saúde e hidratação diár
 
 ---
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
 - **Cálculo Personalizado de Meta:** Baseado na média recomendada de 35 mL por quilo corporal ($35\text{ mL} \times \text{peso}$).
 - **Visualização em Grade (Grid):** Exibição dos registros diários em cartões intuitivos e organizados.
@@ -21,15 +22,13 @@ O **HydroTracker** é um aplicativo mobile focado na saúde e hidratação diár
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 
 - **Flutter** (Dart)
-- **Material Design 3**
-- **Shared Preferences** (`shared_preferences`)
 
 ---
 
-## 📂 Estrutura do Projeto
+##  Estrutura do Projeto
 
 desafio/hidratacao/
 ├── assets/
